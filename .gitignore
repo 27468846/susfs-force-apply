@@ -1,0 +1,3 @@
+# 成品模块包不进 git 树，以 Release 附件分发
+prebuilt/*.zip
+*.zip
