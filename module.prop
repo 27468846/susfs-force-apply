@@ -1,0 +1,6 @@
+id=susfs_force
+name=SuSFS Force Apply
+version=v1.0.0
+versionCode=100
+author=doubao
+description=开机强制应用 BL 属性伪装 + SuSFS 运行时开关（enable-log / avc-spoof / hide-sus-mnts）+ bootconfig 伪装，并写日志到 /data/adb/susfs_force.log
